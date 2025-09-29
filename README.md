@@ -47,15 +47,15 @@ Efficient board representation using NumPy arrays
 
 Water filling optimization to reduce search space
 
-#Requirements
+## Requirements
 Python 3.x
 
 NumPy
 
-#Authors
+## Authors
 103860 Henrique Caroço
 
 96182 Diogo Costa
 
-#Academic Context
+## Academic Context
 This project was developed for the Artificial Intelligence course, demonstrating practical application of state space search and constraint satisfaction problems.
